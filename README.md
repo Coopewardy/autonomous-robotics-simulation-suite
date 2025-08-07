@@ -1,0 +1,1 @@
+# Autonomous Robotics Simulation Suite\n\nA simulation platform for testing AI agents in grid-based robotic environments.
